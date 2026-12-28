@@ -11,6 +11,7 @@ My background is in procurement and procure-to-pay at SLB, with hands-on experie
 | [MyTournament.PB](https://github.com/nainaii1/mytournament-pb) · [Live calendar](https://mytournamentpb.com) | Data ingestion and reconciliation, source verification, deadline tracking, automated quality checks and a public product. |
 | [AI Infrastructure Explorer](https://github.com/nainaii1/ai-infrastructure-explorer) · [Live explorer](https://nainaii1.github.io/ai-infrastructure-explorer/) | Supply-chain mapping, source-linked research, dated developments and transparent model-portfolio tracking. |
 | [The Bill, Posted](https://github.com/nainaii1/toast-terminal) · [Historical experiment](https://nainaii1.github.io/toast-terminal/) | Reproducible cost-accounting methodology and evidence-based reporting for an independent crypto research experiment. |
+| [Interview Studio practice demo](https://github.com/nainaii1/interview-studio-demo) · [Demo](https://nainaii1.github.io/interview-studio-demo/) | Local-first browser rehearsal prototype; privacy-aware design, editable cues and media recording. |
 
 ## What I'm working toward
 
