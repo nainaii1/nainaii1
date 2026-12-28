@@ -1,4 +1,4 @@
-# Hi, I'm Nai 👋
+# Hi, I'm Nainaii 👋
 
 I build AI-assisted operations workflows and data products that make fragmented information easier to trust and act on.
 
